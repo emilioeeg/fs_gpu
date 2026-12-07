@@ -1,0 +1,49 @@
+﻿# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.project/local.ps1
+
+# Model weights (download separately)
+assets/pretrained_models/*.pth
+assets/pretrained_models/*.onnx
+gfpgan/weights/*.pth
+
+# Generated media and temporary files
+output/
+outputs/
+res/
+bin/
+src/
+temp/
+tmp/
+*.log
+data.json
+**/data.json
+
+# Local operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local development artifacts
+.vscode/
+.idea/
+
+# Accidental empty root file
+/git
